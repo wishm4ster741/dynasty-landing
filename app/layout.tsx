@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./globals.css";
+import appIcon from "./dynasty.png";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 
@@ -26,7 +27,12 @@ export const metadata: Metadata = {
     canonical: SITE_URL,
   },
   icons: {
-    icon: "/dynasty.png",
+    icon: appIcon.src,
+    shortcut: appIcon.src,
+    apple: appIcon.src,
+  },
+  verification: {
+    google: "xSCB9DWFLMe2CHraZQ2aMMaqcVaSKtxF39-RO_7HsTw",
   },
   openGraph: {
     type: "website",
