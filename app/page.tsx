@@ -12,7 +12,7 @@ export default function HomePage() {
                 Bagian dari Ekosistem Oasis Group
               </span>
               <h1 className="display-5 fw-bold mb-3">
-                Profil Resmi <span className="text-warning">Dynasty4DToto</span>
+                Profil Resmi <span className="text-warning">Dynasty</span>
               </h1>
               <p className="lead text-light text-opacity-75 mb-4">
                 Pusat informasi ekosistem <strong>Dynasty</strong> di bawah
@@ -227,8 +227,8 @@ export default function HomePage() {
                 </h3>
                 <p className="text-secondary small mb-4">
                   Pilih langkah yang sesuai untuk <strong>login Dynasty</strong>,{" "}
-                  <strong>daftar Dynasty</strong>, atau menghubungi tim
-                  dukungan kami.
+                  <strong>daftar Dynasty</strong>, atau melihat panduan akses
+                  kami.
                 </p>
                 <div className="d-grid gap-2 col-sm-9 mx-auto">
                   <a
@@ -240,10 +240,10 @@ export default function HomePage() {
                     Daftar Dynasty Sekarang
                   </a>
                   <a
-                    href="/contact"
+                    href="#faq"
                     className="btn btn-outline-secondary btn-sm"
                   >
-                    Bantuan Login Dynasty &amp; APK
+                    Panduan Login Dynasty &amp; APK
                   </a>
                 </div>
               </div>
