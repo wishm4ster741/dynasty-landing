@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./globals.css";
-import Navbar from "./components/Navbar.tsx";
-import Footer from "./components/Footer.tsx";
+import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
 
 export const metadata: Metadata = {
   title: "Dynasty — Ekosistem Platform Digital & Layanan Terpadu | Oasis Group",
