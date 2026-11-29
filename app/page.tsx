@@ -10,7 +10,7 @@ export default function HomePage() {
                 Bagian dari Ekosistem Oasis Group
               </span>
               <h1 className="display-5 fw-bold mb-3">
-                Profil Resmi <span className="text-warning">Dynasty</span>
+                Profil Resmi <span className="text-warning">Dynasty4DToto</span>
               </h1>
               <p className="lead text-light text-opacity-75 mb-4">
                 Pusat informasi ekosistem <strong>Dynasty</strong> di bawah
