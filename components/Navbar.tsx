@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import dynastyLogo from "../dynasty.png";
+import dynastyLogo from "/dynasty.png";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
