@@ -5,28 +5,36 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 
 export const metadata: Metadata = {
-  title: "Dynasty — Ekosistem Platform Digital & Layanan Terpadu | Oasis Group",
+  title:
+    "Dynasty — Profil Resmi, Login Dynasty, Dynasty WAP & Download Apk Dynasty | Oasis Group",
   description:
-    "Dynasty menghadirkan solusi platform digital modern yang cepat, aman, dan didukung penuh oleh ekosistem Oasis Group serta layanan pelanggan 24/7.",
-  keywords: ["Dynasty", "Oasis Group", "Platform Digital", "Layanan Digital"],
+    "Halaman profil resmi Dynasty di bawah ekosistem Oasis Group. Panduan akses login Dynasty, Dynasty WAP, alur daftar Dynasty, dan informasi Download Apk Dynasty dengan keamanan berlapis.",
+  keywords: [
+    "login Dynasty",
+    "Dynasty WAP",
+    "daftar Dynasty",
+    "Download Apk Dynasty",
+    "Oasis Group",
+    "Dynasty",
+  ],
   authors: [{ name: "Dynasty — Oasis Group" }],
   robots: { index: true, follow: true },
   alternates: {
-    canonical: "https://dynasty-brand.example.com",
+    canonical: "https://dynasty-land.netlify.app/",
   },
   icons: {
-    icon: "/dynasty-logo.png",
+    icon: "/dynasty.png",
   },
   openGraph: {
     type: "website",
-    title: "Dynasty — Ekosistem Platform Digital Modern",
+    title: "Dynasty — Profil Resmi & Ekosistem Oasis Group",
     description:
-      "Akses layanan digital terpadu dengan sistem keamanan berlapis, performa tinggi, dan dukungan penuh 24 jam dari Oasis Group.",
-    url: "https://dynasty-brand.example.com",
+      "Akses cepat login Dynasty, Dynasty WAP, pendaftaran akun daftar Dynasty, serta panduan Download Apk Dynasty dalam ekosistem Oasis Group.",
+    url: "https://dynasty-land.netlify.app/",
     images: [
       {
-        url: "https://dynasty-brand.example.com/dynasty-hero.jpg",
-        alt: "Brand Dynasty - Oasis Group",
+        url: "https://dynasty-land.netlify.app/dynasty.png",
+        alt: "Profil Resmi Dynasty - Oasis Group",
         width: 1200,
         height: 630,
       },
@@ -34,10 +42,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dynasty — Ekosistem Platform Digital Modern",
+    title: "Dynasty — Profil Resmi & Ekosistem Oasis Group",
     description:
-      "Akses layanan digital terpadu dengan sistem keamanan berlapis dan dukungan penuh 24 jam.",
-    images: ["https://dynasty-brand.example.com/dynasty-hero.jpg"],
+      "Panduan login Dynasty, Dynasty WAP, daftar Dynasty, dan Download Apk Dynasty di bawah naungan Oasis Group.",
+    images: ["https://dynasty-land.netlify.app/dynasty.png"],
   },
 };
 
@@ -50,10 +58,10 @@ const jsonLdSchemas = [
       "@type": "Organization",
       name: "Oasis Group",
     },
-    url: "https://dynasty-brand.example.com",
-    logo: "https://dynasty-brand.example.com/dynasty-logo.png",
+    url: "https://dynasty-land.netlify.app/",
+    logo: "https://dynasty-land.netlify.app/dynasty.png",
     description:
-      "Dynasty adalah platform ekosistem digital modern di bawah naungan Oasis Group.",
+      "Dynasty adalah platform ekosistem digital di bawah naungan Oasis Group yang menyediakan akses login Dynasty, Dynasty WAP, daftar Dynasty, dan Download Apk Dynasty.",
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "customer support",
@@ -66,26 +74,26 @@ const jsonLdSchemas = [
     mainEntity: [
       {
         "@type": "Question",
-        name: "Apa itu platform Dynasty?",
+        name: "Bagaimana cara melakukan login Dynasty dan akses Dynasty WAP?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Dynasty adalah ekosistem layanan digital terpadu yang dirancang untuk memberikan akses cepat, aman, dan stabil bagi pengguna di bawah dukungan Oasis Group.",
+          text: "Pengguna dapat mengakses portal resmi atau versi ringan Dynasty WAP melalui tautan terverifikasi, lalu memasukkan kredensial akun untuk login Dynasty dengan perlindungan sesi terenkripsi di bawah ekosistem Oasis Group.",
         },
       },
       {
         "@type": "Question",
-        name: "Bagaimana keamanan data dan transaksi di Dynasty?",
+        name: "Bagaimana langkah daftar Dynasty bagi pengguna baru?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Seluruh aktivitas dilindungi enkripsi standar modern, pemantauan sistem real-time, serta verifikasi berlapis.",
+          text: "Proses daftar Dynasty dirancang ringkas: buka halaman pendaftaran resmi, lengkapi informasi akun sesuai ketentuan, dan aktifkan keamanan akun sebelum mulai menggunakan layanan Dynasty.",
         },
       },
       {
         "@type": "Question",
-        name: "Kapan layanan bantuan pelanggan tersedia?",
+        name: "Apa yang perlu diperhatikan saat Download Apk Dynasty?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Tim dukungan resmi Dynasty beroperasi 24 jam sehari, 7 hari seminggu melalui kanal bantuan resmi.",
+          text: "Pastikan proses Download Apk Dynasty dilakukan dari kanal resmi agar berkas aplikasi terverifikasi, aman, dan mendukung pembaruan sistem secara stabil.",
         },
       },
     ],
