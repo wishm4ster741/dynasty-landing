@@ -4,7 +4,7 @@ export default function Footer() {
       <div className="container">
         <div className="row gy-4 pb-4 border-bottom border-secondary border-opacity-25">
           <div className="col-lg-6">
-            <h5 className="fw-bold mb-2">DYNASTY</h5>
+            <p className="fs-5 fw-bold mb-2">DYNASTY</p>
             <p className="text-secondary small mb-0">
               Ekosistem platform digital terpadu dari{" "}
               <span className="text-light fw-semibold">Oasis Group</span>.
@@ -16,7 +16,7 @@ export default function Footer() {
           </div>
 
           <div className="col-6 col-lg-3">
-            <h6 className="fw-semibold text-uppercase small mb-3">Navigasi</h6>
+            <p className="fw-semibold text-uppercase small mb-3">Navigasi</p>
             <ul className="list-unstyled small d-grid gap-2 mb-0">
               <li>
                 <a
@@ -51,7 +51,7 @@ export default function Footer() {
           </div>
 
           <div className="col-6 col-lg-3">
-            <h6 className="fw-semibold text-uppercase small mb-3">Akses Cepat</h6>
+            <p className="fw-semibold text-uppercase small mb-3">Akses Cepat</p>
             <ul className="list-unstyled small d-grid gap-2 mb-0">
               <li>
                 <a
