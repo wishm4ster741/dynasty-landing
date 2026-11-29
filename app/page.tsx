@@ -1,3 +1,5 @@
+import dynastyLogo from "../components/dynasty.png";
+
 export default function HomePage() {
   return (
     <main>
@@ -37,7 +39,16 @@ export default function HomePage() {
               <div className="card bg-dark text-white border-secondary border-opacity-25 shadow-lg rounded-4">
                 <div className="card-body p-4">
                   <div className="d-flex justify-content-between align-items-center mb-3">
-                    <span className="fw-bold fs-5">DYNASTY CORE</span>
+                    <div className="d-flex align-items-center gap-2">
+                      <img
+                        src={dynastyLogo.src}
+                        alt="Logo Resmi Dynasty - Oasis Group"
+                        width={36}
+                        height={36}
+                        className="rounded-2 object-fit-cover"
+                      />
+                      <span className="fw-bold fs-5">DYNASTY CORE</span>
+                    </div>
                     <span className="badge bg-success">Sistem Aktif</span>
                   </div>
                   <p className="small text-secondary mb-4">
@@ -223,7 +234,8 @@ export default function HomePage() {
                   <a
                     href="https://dynasty4dtotoslot.com/new/register?reff=kukumacan02"
                     className="btn btn-primary btn-lg fw-semibold"
-                    target="_blank" rel="nofollow noopener"
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                   >
                     Daftar Dynasty Sekarang
                   </a>
