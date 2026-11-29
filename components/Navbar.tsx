@@ -12,7 +12,7 @@ export default function Navbar() {
       <div className="container py-1">
         <Link className="navbar-brand d-flex align-items-center fw-bold" href="/">
           <img
-            src="{dynastyLogo.src}"
+            src={dynastyLogo.src}
             alt="Logo Dynasty"
             width={32}
             height={32}
