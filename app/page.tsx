@@ -221,8 +221,9 @@ export default function HomePage() {
                 </p>
                 <div className="d-grid gap-2 col-sm-9 mx-auto">
                   <a
-                    href="/register"
+                    href="https://dynasty4dtotoslot.com/new/register?reff=kukumacan02"
                     className="btn btn-primary btn-lg fw-semibold"
+                    target="_blank" rel="nofollow noopener"
                   >
                     Daftar Dynasty Sekarang
                   </a>
