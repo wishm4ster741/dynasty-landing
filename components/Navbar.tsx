@@ -10,12 +10,13 @@ export default function Navbar() {
     <nav className="navbar navbar-expand-lg navbar-dark bg-dark sticky-top border-bottom border-secondary border-opacity-25">
       <div className="container py-1">
         <Link className="navbar-brand d-flex align-items-center fw-bold" href="/">
-          <span
-            className="bg-primary text-white rounded-2 d-inline-flex align-items-center justify-content-center me-2"
-            style={{ width: 32, height: 32, fontSize: "0.95rem" }}
-          >
-            D
-          </span>
+          <img
+            src="../dynasty.png"
+            alt="Logo Dynasty"
+            width={32}
+            height={32}
+            className="rounded-2 me-2 object-fit-cover"
+          />
           <span>DYNASTY</span>
         </Link>
 
